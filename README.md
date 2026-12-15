@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Fitri Hazizah 👋
 
-<!--
-**fitrihazizah7/fitrihazizah7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Digital content creator from Indonesia, building an **AI content office** for international audiences.
 
-Here are some ideas to get you started:
+## 🏢 Si Cantik AI Office
+A team of named AI staff producing English content for Facebook and beyond:
+- ✍️ Writing & scripts
+- 🎨 Images & design
+- 🎙️ Voiceover & subtitles
+- 🔎 Trend research
+- 📅 Scheduling & reports
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tools we use
+Gemini · NVIDIA NIM · Groq · Cloudflare Workers AI · OpenRouter · Canva · Meta Business Suite
+
+## 📫 Work with me
+Open to collaborations, content projects, and AI automation ideas.
