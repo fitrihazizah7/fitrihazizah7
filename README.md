@@ -18,6 +18,14 @@ The exact system I use to plan a month of short-form content:
 👉 **Get it here: https://payhip.com/b/wzlic**
 Payment goes through Payhip; the ZIP is delivered instantly after checkout.
 
+
+### More products
+- **50 Health Reel Scripts — US$12** https://payhip.com/b/OQwko
+- **60 Faceless Health Reels AI Prompts — US$9** https://payhip.com/b/6a1NH
+- **Health Reels Creator Bundle — US$17** https://payhip.com/b/0l5zd
+- **30 Done-For-You Health Reel Plans — US$7** https://payhip.com/b/hFl0t
+- **120 Health Reel Thumbnail Titles — US$7** https://payhip.com/b/Tk7J8
+
 ## 🎬 What I do
 
 - Short-form video concepts & hooks (Reels / Shorts / TikTok, 10–30 seconds)
