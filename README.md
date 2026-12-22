@@ -5,26 +5,37 @@ Indonesia 🇮🇩 · English-language short-form video · 2.8M+ views in 30 day
 
 I run **FitriMotion** — a small AI-assisted content studio that plans, scripts, voices, and edits short medical / human-body fact videos for viewers in Brazil, the US, and around the world. My best-performing Reels pass 200K–1M views each, with 99%+ of viewers coming from outside my follower base.
 
-## 🛒 My product
+## Digital Products for Short-Form Creators
 
-### AI Reels Prompt Pack + Content Calendar — US$9
-The exact system I use to plan a month of short-form content:
+### Animation & Film-in-Code Skills
 
-- **50 ready-to-use AI prompts** for human-body / medical-fact Reels (hook, script prompt, visual prompt)
-- **7 proven hook formulas** for the first 2 seconds
-- **30-day content calendar** you can copy into Sheets or Notion
-- **30 captions + 5 hashtag sets** ready to paste
+- **[24 Styles Film-in-Code Reels Skill](https://payhip.com/b/ENVTf) — US$7**
+  24 original visual styles (2D, 3D, cinematic, ultra-realistic, and cartoon) with a text-to-film workflow, Python and Node.js code templates, three.js scenes, Remotion, and FFmpeg rendering. Works with Gemini, Claude, and Muse AI assistants.
 
-👉 **Get it here: https://payhip.com/b/wzlic**
-Payment goes through Payhip; the ZIP is delivered instantly after checkout.
+- **[Character-Locked 2D Animation Reels Skill — Faceless Story Shorts for US Creators](https://payhip.com/b/gyDd2) — US$7**
+  A SKILL.md workflow to keep one 2D character consistent across scenes, with 30 motion prompts, 20 story hooks, storyboard planning, and a pre-publish QC checklist. Digital text pack for Gemini, Claude AI, and Muse AI; bring your own AI video tool.
 
+### Health Reels Creator Packs
 
-### More products
-- **50 Health Reel Scripts — US$12** https://payhip.com/b/OQwko
-- **60 Faceless Health Reels AI Prompts — US$9** https://payhip.com/b/6a1NH
-- **Health Reels Creator Bundle — US$17** https://payhip.com/b/0l5zd
-- **30 Done-For-You Health Reel Plans — US$7** https://payhip.com/b/hFl0t
-- **120 Health Reel Thumbnail Titles — US$7** https://payhip.com/b/Tk7J8
+- **[Health Reels Creator Bundle](https://payhip.com/b/0l5zd) — US$17**
+  A larger library of health and wellness reel content resources in one ZIP download, ready to adapt for Instagram Reels, TikTok, and YouTube Shorts.
+
+- **[50 Health Reel Scripts](https://payhip.com/b/OQwko) — US$12**
+  50 ready-to-adapt health and wellness reel scripts delivered as digital text files in a ZIP download.
+
+- **[60 Faceless Health Reels AI Prompts](https://payhip.com/b/6a1NH) — US$9**
+  60 AI prompts for planning faceless health and wellness reels, delivered as digital text files in a ZIP download.
+
+- **[AI Reels Prompt Pack Content Calendar](https://payhip.com/b/wzlic) — US$9**
+  An AI prompt pack for Reels with a content calendar, delivered as one digital ZIP download.
+
+- **[30 Done-For-You Health Reel Plans](https://payhip.com/b/hFl0t) — US$7**
+  30 ready-made health and wellness reel plans to follow and customize, delivered as digital text files in a ZIP download.
+
+- **[120 Health Reel Thumbnail Titles](https://payhip.com/b/Tk7J8) — US$7**
+  120 thumbnail and cover title ideas for health and wellness reels, delivered as digital text files in a ZIP download.
+
+*Health packs are educational creator content only and are not medical advice, diagnosis, or treatment. All products are for personal creator use; resale, redistribution, and sharing are not permitted.*
 
 ## 🎬 What I do
 
@@ -36,7 +47,7 @@ Payment goes through Payhip; the ZIP is delivered instantly after checkout.
 
 ## 🤝 Work with me
 
-- **Buy the prompt pack:** https://payhip.com/b/wzlic
+- **Shop all products:** https://payhip.com/FitriHazizah
 - **Hire me for a content pack:** open an issue in this repo or reach me via my Facebook profile (Fitri Hazizah / FitriMotion)
 - **Sponsor my open work:** GitHub Sponsors profile coming soon
 
